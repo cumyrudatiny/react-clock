@@ -1,0 +1,53 @@
+.watchtower-root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+.tower-and-clock {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.tower { width: 160px; height: 240px; }
+
+.clock-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.analog-clock .face {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 30%, #fff, #f0f0f0);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hand {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform-origin: bottom center;
+}
+
+.hand.hour { width: 6px; height: 36px; background: #2d2d2d; border-radius: 4px; margin-top: -36px; }
+.hand.minute { width: 4px; height: 54px; background: #222; border-radius: 3px; margin-top: -54px; }
+.hand.second { width: 2px; height: 64px; background: #d64545; border-radius: 2px; margin-top: -64px; }
+
+.center { width: 10px; height: 10px; background: #2d2d2d; border-radius: 50%; position: absolute; }
+
+.digital .time { font-size: 1.25rem; font-weight: 600; }
+.digital .date { font-size: 0.9rem; color: #555; }
+
+.hint { color: #666; font-size: 0.9rem; }
